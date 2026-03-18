@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Manrope', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #061633;
+}
+
+.font-display {
+  font-family: 'Sora', sans-serif;
+}
+
+.eid-card {
+  animation: cardRise 550ms ease-out;
+}
+
+.eid-salami-value {
+  color: #ffe19a;
+  letter-spacing: -0.03em;
+  text-shadow: 0 2px 12px rgba(245, 209, 119, 0.28);
+}
+
+.eid-card.is-export {
+  animation: none;
+  border-color: rgba(254, 243, 199, 0.5);
+}
+
+.eid-card.is-export .eid-layer-2 {
+  opacity: 0.95;
+}
+
+.eid-card.is-export .eid-boxes {
+  margin-top: 30px;
+}
+
+.eid-card.is-export .eid-salami-panel {
+  border-color: rgba(254, 243, 199, 0.58);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.13));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.eid-card.is-export .eid-note-panel {
+  border-color: rgba(255, 255, 255, 0.42);
+  background: rgba(10, 40, 82, 0.76);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.eid-card.is-export .eid-salami-value {
+  color: #ffe19a;
+  text-shadow: none;
+  -webkit-text-fill-color: #ffe19a;
+  background: none;
+}
+
+@keyframes cardRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
